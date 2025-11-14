@@ -23,10 +23,10 @@ checksums           rmd160  45de7270cc0cc807bd63fd19d7e7470048b83428 \
                     size    1409828
 
 # Note: 3.6 needed for a few old Gnome ports, remove once those have been migrated to 3.10+
-python.versions     36 310 311 312 313 314 315
+python.versions     34 35 36 37 38 39 310 311 312 313 314 315
 
 if {${name} ne ${subport}} {
-    if {${python.version} == 36} {
+    if {${python.version} <= 36} {
         version     3.44.1
         revision    0
         use_xz      yes
